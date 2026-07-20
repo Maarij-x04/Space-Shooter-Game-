@@ -1,0 +1,22 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+*.out
+build/
+bin/
+Debug/
+Release/
+x64/
+x86/
+
+# IDE / editor files
+.vscode/
+.vs/
+*.sln
+*.vcxproj*
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
